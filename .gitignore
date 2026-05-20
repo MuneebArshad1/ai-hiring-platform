@@ -1,0 +1,18 @@
+# Ignore python virtual environments in the backend
+backend/venv/
+backend/.venv/
+**/venv/
+__pycache__/
+*.pyc
+
+# Ignore node_modules in the frontend
+frontend/node_modules/
+**/node_modules/
+
+# Ignore local environment variables/secrets
+.env
+*.env.local
+
+# Ignore OS specific files
+.DS_Store
+Thumbs.db
